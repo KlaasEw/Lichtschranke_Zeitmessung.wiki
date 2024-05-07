@@ -1,4 +1,3 @@
-## Bauteilliste
 Die folgenden Komponenten werden zur Umsetzung des Projektes benötigt:
 
  | Bauteil | Anzahl | Bezugsquelle |
